@@ -15,3 +15,4 @@ and set iterm to use nerd font. [*](https://stackoverflow.com/a/72973274)
 ```
 iTerm2 → Preferences → Profiles → Text
 ```
+
