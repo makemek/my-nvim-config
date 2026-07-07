@@ -1,20 +1,19 @@
-return {
-  'nvim-lualine/lualine.nvim',
-  dependencies = { 'nvim-tree/nvim-web-devicons' },
-  config = function()
-    require('lualine').setup {
-      sections = {
-        lualine_a = {
-          {
-            'filename',
-            path = 1,
-          },
-        },
-        lualine_b = { 'diagnostics' },
-        lualine_c = {},
-        lualine_x = { 'searchcount' },
-        lualine_y = {},
+vim.pack.add {
+  'https://github.com/nvim-tree/nvim-web-devicons',
+  'https://github.com/nvim-lualine/lualine.nvim'
+}
+
+require('lualine').setup {
+  sections = {
+    lualine_a = {
+      {
+        'filename',
+        path = 1,
       },
-    }
-  end,
+    },
+    lualine_b = { 'diagnostics' },
+    lualine_c = {},
+    lualine_x = { 'searchcount' },
+    lualine_y = {},
+  },
 }
